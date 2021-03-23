@@ -9,6 +9,4 @@ The [pydelphin](https://pypi.org/project/PyDelphin/) and [rdflib](https://pypi.o
 ## Resource Description Framework
 **Resource Description Framework (RDF)** is a framework for representing information using graphs and it is intended to represent information on the Web that needs to be processed. The World Wide Web Consortium (W3C) has a [primer](https://www.w3.org/TR/rdf11-primer/) which provide the basic knowledge required to effectively use RDF to the reader.
 
-When using RDF data, we don't make assumptions about the resources represented. 
-
-The way we represent semantic characteristic about resources in RDF is by defining vocabularies, which are written in **Resource Description Framework Language (RDFS)**, which is described [here](https://www.w3.org/TR/rdf-schema/)
+When using RDF data, we don't make assumptions about the resources represented. The way we represent semantic characteristic about resources in RDF is by defining vocabularies, which are written in **Resource Description Framework Language (RDFS)**, which is described [here](https://www.w3.org/TR/rdf-schema/)
